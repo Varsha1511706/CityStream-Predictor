@@ -133,7 +133,7 @@ Studying traffic dynamics using data-driven approaches.
 
 ### 1. Clone the Repository
 
-git clone https://github.com/yourusername/Urban-Traffic-Flow-Forecasting.git
+git clone https://github.com/Varsha1511706/CityStream-Predictor.git
 
 ### 2. Navigate to the Project Folder
 
